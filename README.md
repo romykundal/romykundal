@@ -2,99 +2,222 @@
 
 ### AI Engineer | Full-Stack Developer | Solution Architect
 
-I am a Software Engineer and Solution Architect with **13+ years of experience** building scalable applications, intelligent systems, and production-ready software solutions.
+Software Engineer and Solution Architect with **13+ years of experience** designing, architecting, and building scalable applications, distributed systems, AI-powered products, and enterprise software solutions.
 
-I specialize in combining **AI, modern web technologies, backend engineering, and cloud infrastructure** to solve real-world business problems.
+I specialize in combining **AI, full-stack engineering, cloud infrastructure, system integrations, and automation** to solve complex business problems and deliver production-ready products.
 
-My focus is on transforming ideas into reliable products, from architecture and development to automation, deployment, and production.
+My engineering focus includes:
 
-- 🤖 Building AI-powered applications, LLM integrations, and intelligent agents.
-- 🏗️ Designing scalable software architectures and distributed systems.
-- ⚡ Developing modern full-stack web applications and APIs.
-- 🔄 Building workflow automation and AI-driven business solutions.
-- 🧠 Exploring local LLMs, RAG, agentic workflows, and AI infrastructure.
+- 🤖 AI engineering, LLM applications, AI agents, and multi-agent systems.
+- 🏗️ Solution architecture, distributed systems, and scalable backend engineering.
+- ⚡ Full-stack web and mobile application development.
+- ☁️ Cloud architecture, infrastructure, DevOps, and Linux server administration.
+- 💳 Payment gateway integrations and transaction processing systems.
+- 📡 Real-time messaging, event-driven architectures, and IoT communication.
+- 🔄 Workflow automation, marketing automation, and enterprise integrations.
 
 ---
 
-## 🚀 Core Expertise
+## 🚀 Core Engineering Expertise
 
-| Area | Technologies & Expertise |
+| Domain | Technologies & Expertise |
 |---|---|
-| AI Engineering | LLMs, RAG, AI Agents, Multi-Agent Systems, Prompt Engineering |
+| AI Engineering | LLMs, RAG, AI Agents, Multi-Agent Systems, Agentic Workflows |
+| AI Agent Builders | LangGraph, CrewAI, AutoGen, n8n, Flowise, Dify |
 | Generative AI | OpenAI, Google Gemini, Vertex AI, Ollama |
-| Frontend | React, Next.js, TypeScript, Angular, Ionic |
-| Backend | Node.js, NestJS, Hapi.js, Python, FastAPI, Flask |
-| UI & State | Tailwind CSS, shadcn/ui, Zustand, Redux Toolkit |
-| Workflow Automation | n8n, Make, Activepieces, React Flow |
+| Frontend Engineering | React, Next.js, TypeScript, Angular, Ionic |
+| Backend Engineering | Node.js, NestJS, Hapi.js, Python, FastAPI, Flask |
+| API & Integrations | REST APIs, WebSockets, GraphQL, Third-party Integrations |
+| Payment Systems | Payment Gateway Integration, Payment Processing, Webhooks, Subscription Billing |
+| Messaging & Streaming | RabbitMQ, Apache Kafka, EMQX, MQTT |
+| Cloud Platforms | AWS, Google Cloud Platform (GCP), Microsoft Azure |
+| Server & DevOps | Linux, Ubuntu, Docker, Nginx, CI/CD, Server Administration |
 | Databases | PostgreSQL, MongoDB, MySQL, Redis |
 | Vector Search | OpenSearch, Vector Databases, Embeddings |
 | Data Engineering | Apache Spark, Kafka, Airflow, dbt, Databricks, Snowflake, BigQuery |
-| Cloud & DevOps | AWS, Docker, CI/CD, Nginx, Linux |
+| Marketing Technology | Braze, Marketing Automation, Customer Engagement, Event-Driven Campaigns |
 | Blockchain | Web3, Smart Contracts, DeFi |
 
-## 🧠 AI & Intelligent Systems
+## 🧠 AI, LLM & Agent Engineering
 
-I work on designing and building AI-powered solutions, including:
+Designing and developing intelligent applications and autonomous workflows.
 
-- Retrieval-Augmented Generation (RAG) systems.
-- AI agents and multi-agent architectures.
-- LLM-powered applications and conversational interfaces.
-- AI workflow orchestration and business process automation.
-- Document intelligence and knowledge retrieval.
-- Local LLM deployment and inference using Ollama.
-- AI integrations using OpenAI, Gemini, and Vertex AI.
-- Vector search and semantic retrieval systems.
+**AI & LLM Technologies**
+- OpenAI API and LLM integrations.
+- Google Gemini and Vertex AI.
+- Ollama and local LLM deployment.
+- Retrieval-Augmented Generation (RAG).
+- Vector databases and semantic search.
+- Embeddings and knowledge retrieval.
+- Prompt engineering and structured AI outputs.
 
-## 💻 Full-Stack Engineering
+**AI Agents & Agent Builders**
+- LangGraph
+- CrewAI
+- AutoGen
+- n8n AI Agents
+- Flowise
+- Dify
+- Custom AI agent orchestration and tool calling.
+- Multi-agent collaboration and autonomous workflows.
+- MCP (Model Context Protocol) integrations.
 
-**Frontend**
-- React.js, Next.js, TypeScript
-- Angular, Ionic
-- Tailwind CSS, shadcn/ui
-- Zustand, Redux Toolkit, React Flow
+**AI Applications**
+- AI-powered SaaS platforms.
+- Conversational AI and intelligent assistants.
+- Document intelligence and knowledge assistants.
+- AI-powered video and content analysis.
+- Business process automation using AI.
+- Agentic workflow orchestration.
 
-**Backend**
-- Node.js, NestJS, Hapi.js
-- Python, FastAPI, Flask
-- REST APIs, WebSockets, Microservices
-- PostgreSQL, MongoDB, Redis
+## 💻 Full-Stack Software Engineering
 
-**Cloud & Infrastructure**
-- AWS, Docker, Linux
-- Nginx, CI/CD pipelines
-- Application deployment and production monitoring
-- Scalable backend architecture
+**Frontend Development**
+- React.js, Next.js, TypeScript.
+- Angular and Ionic.
+- Tailwind CSS and shadcn/ui.
+- Zustand and Redux Toolkit.
+- React Flow and visual workflow builders.
+- Responsive web and mobile applications.
 
-## 🔄 Automation & Data Engineering
+**Backend Development**
+- Node.js, NestJS, Hapi.js.
+- Python, FastAPI, Flask.
+- RESTful APIs and GraphQL.
+- WebSockets and real-time applications.
+- Microservices and distributed architectures.
+- Authentication, authorization, and API security.
 
-- Workflow automation using n8n, Make, and Activepieces.
-- Custom automation platforms and visual workflow builders.
-- API integrations and event-driven architectures.
-- Data pipelines using Apache Spark, Kafka, and Airflow.
-- Analytics and data processing with Databricks and Snowflake.
-- ETL/ELT pipelines and data transformation using dbt.
+## ☁️ Cloud Computing, DevOps & Infrastructure
+
+Experience designing and deploying cloud-native applications and managing production infrastructure.
+
+**Cloud Platforms**
+- Amazon Web Services (AWS).
+- Google Cloud Platform (GCP).
+- Microsoft Azure.
+- Cloud deployment and infrastructure architecture.
+- Cloud storage, networking, and managed services.
+- Application scaling and production environments.
+
+**Linux & Server Administration**
+- Ubuntu and Debian Linux.
+- Linux server configuration and administration.
+- SSH, UFW, firewall and security configuration.
+- Nginx and reverse proxy configuration.
+- SSL/TLS and HTTPS setup.
+- PM2 and application process management.
+- MongoDB and PostgreSQL server administration.
+- Server monitoring, troubleshooting, and optimization.
+
+**DevOps & Deployment**
+- Docker and containerization.
+- CI/CD pipelines.
+- GitHub Actions.
+- Nginx and web server management.
+- Application deployment and production maintenance.
+- Infrastructure automation.
+
+## 📡 Messaging, Event-Driven Systems & IoT
+
+Building reliable asynchronous communication systems, real-time applications, and distributed event-driven architectures.
+
+**Message Brokers & Streaming**
+- RabbitMQ.
+- Apache Kafka.
+- EMQX.
+- MQTT protocol.
+- Event-driven architecture.
+- Message queues and asynchronous processing.
+- Pub/Sub messaging patterns.
+- Real-time data streaming.
+- Distributed messaging and event processing.
+
+**Applications**
+- IoT communication and device messaging.
+- Real-time notifications.
+- Microservices communication.
+- Event-driven backend systems.
+- High-throughput data processing.
+
+## 💳 Payment Gateway & Financial Integrations
+
+Designing and integrating payment systems for web applications, mobile applications, and SaaS platforms.
+
+**Payment Engineering**
+- Payment gateway API integrations.
+- Payment authorization and transaction processing.
+- Payment webhooks and event handling.
+- Subscription and recurring billing.
+- Payment status synchronization.
+- Refunds and transaction lifecycle management.
+- Secure payment integration and error handling.
+- Third-party financial service integrations.
+
+## 📈 Marketing Technology & Business Automation
+
+Integrating marketing platforms, customer engagement systems, and automated communication workflows.
+
+**Marketing Automation**
+- Braze integrations.
+- Customer engagement automation.
+- Event-based campaign triggers.
+- Customer segmentation and personalization.
+- Automated email campaigns.
+- User activity and behavioral event tracking.
+- Marketing API integrations.
+- Campaign data processing and analytics.
+
+**Workflow Automation**
+- n8n.
+- Make.
+- Activepieces.
+- Custom automation engines.
+- API orchestration and integration.
+- AI-powered business workflows.
+- Visual workflow and automation builders.
+
+## 📊 Data Engineering & Analytics
+
+- Apache Spark and PySpark.
+- Apache Kafka.
+- Apache Airflow.
+- dbt.
+- Databricks.
+- Snowflake.
+- Google BigQuery.
+- Data pipelines and ETL/ELT.
+- Data processing and analytics.
+- Search and data indexing with OpenSearch.
 
 ## 🏗️ Selected Projects & Engineering Areas
 
 **AI-Powered Knowledge Assistant**
-- Built knowledge retrieval and conversational AI workflows.
-- Integrated LLMs, vector search, and content-based recommendations.
-- Worked with Node.js, PostgreSQL, Gemini, and Vertex AI.
+- LLM-powered knowledge retrieval and conversational AI.
+- RAG architecture and semantic search.
+- Node.js, PostgreSQL, Gemini, and Vertex AI.
 
 **AI-Powered Automotive Platform**
-- Developing AI-assisted vehicle analysis and conversational experiences.
-- Integrated video analysis, generative AI, and knowledge retrieval.
-- Worked with Node.js, Hapi.js, Google Gemini, and cloud services.
+- AI-assisted vehicle video analysis.
+- Intelligent reporting and conversational AI.
+- Node.js, Hapi.js, Google Gemini, and cloud infrastructure.
+
+**Marketing Automation & Customer Engagement**
+- Automated personalized email campaigns.
+- Customer activity tracking and event-driven integrations.
+- Braze, WordPress REST APIs, Node.js, and AWS.
 
 **Workflow Automation & AI Agents**
-- Designing automation systems and visual workflow builders.
-- Integrating APIs, LLMs, and intelligent decision-making workflows.
-- Exploring agentic architectures and autonomous software workflows.
+- Visual workflow builders and automation platforms.
+- AI agent orchestration and API integrations.
+- React Flow, Node.js, TypeScript, and LLM integrations.
 
-**Scalable Full-Stack Applications**
-- Built web and mobile applications.
-- Designed backend services, APIs, and database architectures.
-- Focused on maintainability, performance, and production readiness.
+**Scalable Full-Stack & Payment Applications**
+- Web and mobile applications.
+- Backend APIs and third-party payment integrations.
+- Database architecture and production deployment.
+
+---
 
 ## 🛠️ Technology Stack
 
@@ -104,23 +227,39 @@ JavaScript · TypeScript · Python · SQL
 
 **Frontend**
 
-React · Next.js · Angular · Ionic · Tailwind CSS
+React · Next.js · Angular · Ionic · Tailwind CSS · shadcn/ui
 
 **Backend**
 
 Node.js · NestJS · Hapi.js · FastAPI · Flask
 
-**AI / ML**
+**AI & Agent Engineering**
 
-OpenAI · Gemini · Vertex AI · Ollama · RAG · LangChain · AI Agents
+OpenAI · Gemini · Vertex AI · Ollama · LangGraph · CrewAI · AutoGen · Flowise · Dify · RAG · MCP
 
-**Databases & Data**
+**Databases & Search**
 
-PostgreSQL · MongoDB · Redis · OpenSearch · Kafka · Spark · Snowflake · Databricks
+PostgreSQL · MongoDB · MySQL · Redis · OpenSearch · Vector Databases
 
-**Automation & Infrastructure**
+**Messaging & Streaming**
 
-n8n · Make · Activepieces · AWS · Docker · Linux · GitHub Actions
+RabbitMQ · Apache Kafka · EMQX · MQTT
+
+**Cloud & Infrastructure**
+
+AWS · GCP · Microsoft Azure · Linux · Ubuntu · Docker · Nginx · CI/CD
+
+**Payments & Marketing**
+
+Payment Gateway Integrations · Subscription Billing · Braze · Marketing Automation
+
+**Data Engineering**
+
+Apache Spark · Airflow · dbt · Databricks · Snowflake · BigQuery
+
+**Automation**
+
+n8n · Make · Activepieces · React Flow
 
 ---
 
@@ -134,20 +273,22 @@ n8n · Make · Activepieces · AWS · Docker · Linux · GitHub Actions
 
 ## 🤝 Let's Connect
 
-I am interested in collaborating on:
+Interested in collaborating on:
 
-- AI-powered products and SaaS platforms.
-- LLM applications and intelligent agents.
-- Full-stack engineering and solution architecture.
-- Workflow automation and scalable systems.
-- Challenging engineering problems.
+- AI-powered applications and SaaS platforms.
+- LLM applications, AI agents, and intelligent automation.
+- Enterprise software and solution architecture.
+- Cloud infrastructure and distributed systems.
+- Payment systems and third-party integrations.
+- Real-time messaging and event-driven applications.
+- Complex engineering challenges and product development.
 
 🌐 **Portfolio:** https://romykundal.dev
 
-💼 **GitHub:** https://github.com/romykundal
+💻 **GitHub:** https://github.com/romykundal
 
 🏢 **Company:** https://hangrycub.org
 
 ---
 
-*Building intelligent systems. Engineering scalable solutions. Turning ideas into products.*
+*Engineering intelligent systems. Architecting scalable solutions. Building products that solve real-world problems.*
